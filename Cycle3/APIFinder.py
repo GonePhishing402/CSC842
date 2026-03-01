@@ -61,9 +61,9 @@ for externalReference in currentProgram.getReferenceManager().getExternalReferen
                 category = cat
                 break
 
-        set = []
-        set.extend([call_addr, api, function_name, category])
-        table.append(set)
+        entry = []
+        entry.extend([call_addr, api, function_name, category])
+        table.append(entry)
         table2.append(api)
 
 table = sorted(table)

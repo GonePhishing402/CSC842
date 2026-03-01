@@ -38,7 +38,7 @@ Get-AzVMsInVNet -VNetName <Name> -ResourceGroupName <RG>
 ```powershell
 Get-AzVNetFirewall -VNetName <Name> -ResourceGroupName <RG>  
 ```
-### 🔹 List Vulnerbilities in a Network Security Group (NSG)
+### 🔹 List Vulnerabilities in a Network Security Group (NSG)
 ```powershell
 Get-AzNSGVulnerabilities -ResourceGroupName <RG> 
 ```

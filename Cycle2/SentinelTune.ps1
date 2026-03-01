@@ -84,8 +84,8 @@ Write-Host "`n=== Detailed Alert Rule Insights ===`n" -ForegroundColor Yellow
 $formattedRules | Format-Table -AutoSize
 
 # Define output paths
-$HtmlOutputPath = "C:\Users\jaredgraff\Documents\REPO\Powershell\Sentinel_Report.html"
-$ExcelOutputPath = "C:\Users\jaredgraff\Documents\REPO\Powershell\Sentinel_Report.xlsx"
+$HtmlOutputPath = "$env:USERPROFILE\Documents\Sentinel_Report.html"
+$ExcelOutputPath = "$env:USERPROFILE\Documents\Sentinel_Report.xlsx"
 
 ### **Export to Excel (Instead of CSV)**
 $formattedRules | Export-Excel -Path $ExcelOutputPath -WorksheetName "SentinelData" -AutoSize -BoldTopRow

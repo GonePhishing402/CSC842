@@ -38,7 +38,7 @@ pip install openai
        api_version="<API_VERSION>",
        azure_endpoint="<AZURE_ENDPOINT>"
 ```
-3. **Specify you deployed model:**
+3. **Specify your deployed model:**
 ```python
    model = "<DEPLOYED_MODEL_NAME>"
 ```

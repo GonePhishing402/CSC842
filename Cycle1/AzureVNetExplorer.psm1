@@ -1,6 +1,3 @@
-﻿Connect-AzAccount -Environment AzureUSGovernment
-Connect-AzAccount -Environment AzureUSGovernment
-Connect-AzAccount -Environment AzureUSGovernment
 ## View Virtual Networks in Azure Subscription
 function Get-AzVNets {
     param ([string]$SubscriptionId)
